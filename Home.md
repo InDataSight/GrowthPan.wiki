@@ -1,4 +1,6 @@
+Personal Growth Plan - Cloud Data Engineer
 
+```mermaid
 mindmap
   root((GrowthPlan))
     Cloud
@@ -35,10 +37,4 @@ mindmap
         MongoDB
         ::icon(fa fa-database)
         Other: Redis, Cassandra
-
-flowchart LR
-
-A[Hard] -->|Text| B(Round)
-B --> C{Decision}
-C -->|One| D[Result 1]
-C -->|Two| E[Result 2]
+```
