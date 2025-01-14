@@ -14,7 +14,7 @@ mindmap
       ::icon(fa fa-cloud) 
         CLF-C02 Cloud Practitioner
          SAA-C03 Solutions Architect Associate
-          DEA-C01 Data Engineer Data Associate
+          DEA-C01 Data Engineer Associate
     Basics
      Current Stack
       SQL      
