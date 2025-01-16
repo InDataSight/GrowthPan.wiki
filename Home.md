@@ -5,7 +5,6 @@ mindmap
   root((GrowthPlan))
     Cloud
       AZURE
-      ::icon(fa fa-cloud)
         DP-900 Data Fundamentals
          DP-203 Data Engineer Associate (RETIRED)
          DP-500 Enterprise Data Analyst Associate (RETIRED)
@@ -15,7 +14,6 @@ mindmap
        AZ-305 Solutions Architect Expert
                 
       AWS
-      ::icon(fa fa-cloud) 
         CLF-C02 Cloud Practitioner
          SAA-C03 Solutions Architect Associate
           DEA-C01 Data Engineer Associate
@@ -28,17 +26,13 @@ mindmap
       Select second from: R,JavaScript,Java,Go,Scala,C#
     
     HomeLabServer
-    ::icon(fa fa-server)
       Orchestration
         Airflow
         DBT
         Other: Prefect, Dagster
       Databases
         MySQL
-        ::icon(fa fa-database)
         PostgreSQL
-        ::icon(fa fa-database)
         MongoDB
-        ::icon(fa fa-database)
         Other: Redis, Cassandra
 ```
