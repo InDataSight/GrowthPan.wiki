@@ -24,14 +24,4 @@ mindmap
      Add to stack
       Select first from: R,JavaScript,Java,Go,Scala,C#
       Select second from: R,JavaScript,Java,Go,Scala,C#
-    
-    HomeLabServer
-      Orchestration
-        Airflow
-        DBT
-        Other: Prefect, Dagster
-      Databases
-        MySQL
-        PostgreSQL
-        MongoDB
-        Other: Redis, Cassandra```
+```
