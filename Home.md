@@ -34,6 +34,4 @@ mindmap
         MySQL
         PostgreSQL
         MongoDB
-        Other: Redis, Cassandra
-
-```
+        Other: Redis, Cassandra```
