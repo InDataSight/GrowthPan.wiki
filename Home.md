@@ -1,4 +1,4 @@
-mindmap
+```mindmap
   root((GrowthPlan))
     Cloud
       AZURE
@@ -32,3 +32,4 @@ mindmap
         PostgreSQL
         MongoDB
         Other: Redis, Cassandra
+```
