@@ -1,4 +1,5 @@
-```mindmap
+```mermaid
+mindmap
   root((GrowthPlan))
     Cloud
       AZURE
