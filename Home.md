@@ -4,12 +4,12 @@ mindmap
     Cloud
       AZURE
         DP-900 Data Fundamentals
-        DP-203 Data Engineer Associate (RETIRED)
-        DP-500 Enterprise Data Analyst Associate (RETIRED)
+         DP-203 Data Engineer Associate - RETIRED
+         DP-500 Enterprise Data Analyst Associate - RETIRED
         DP-600 Fabric Analytics Engineer Associate
-        DP-700 Fabric Data Engineer Associate
+         DP-700 Fabric Data Engineer Associate
         AZ-900 Azure Fundamentals
-        AZ-305 Solutions Architect Expert
+         AZ-305 Solutions Architect Expert
                 
       AWS
         CLF-C02 Cloud Practitioner
