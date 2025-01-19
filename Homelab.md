@@ -1,3 +1,5 @@
+[22.04 LTS Jammy Jellyfish) EOL April 2027 ](https://ubuntu.com/about/release-cycle)
+
 Day 1 - Sun 19 Jan, 2025
 Goal: fresh install of the 22.04 LTS Ubuntu Server on BizoLab1, document installation process, logs, available commands after install.
 
@@ -17,7 +19,7 @@ Samsung 980 1TB <br>
 ![Terminal](https://github.com/InDataSight/GrowthPan/blob/main/Linux_Ubuntu_Server_2204_terminal.jpg)
 
 - [ ] Step x - Installer update e.g. from 23.08.01 to 24.10.1 <br>
-[Release notes]()
+[Release notes](https://github.com/canonical/subiquity/releases)
 
 - [ ] Step x - Select Keyboard
 - [ ] Step x - Select Keyboard
