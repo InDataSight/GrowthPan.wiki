@@ -5,6 +5,7 @@ BizoLab1 - old hardware,Intel i7-2600K(3.4GHz) 4/8, 16GB, 2x Samsung 860 EVO 250
 
 - [ ] Step x - setup boot in bios, place boot media
 - [ ] Step x - boot, select ''
+![Select Language](https://github.com/InDataSight/GrowthPan/blob/main/Linux_Ubuntu_Server_2204_basic_installation_1.png)
 - [ ] Step x - select language (switch between the install and terminal alt+F1, F2)
 - [ ] Step x - 
 - [ ] Step x - 
