@@ -14,7 +14,20 @@ Samsung 980 1TB <br>
 
 - [x] Step x - select language (switch between the install and terminal alt+F1, F2)
 ![Select Language](https://github.com/InDataSight/GrowthPan/blob/main/Linux_Ubuntu_Server_2204_basic_installation_1.png)
+![Terminal](https://github.com/InDataSight/GrowthPan/blob/main/Linux_Ubuntu_Server_2204_terminal.jpg)
 
-- [ ] Step x - 
+- [ ] Step x - Installer update e.g. from 23.08.01 to 24.10.1 <br>
+[Release notes]()
 
-- [ ] Step x - 
+- [ ] Step x - Select Keyboard
+- [ ] Step x - Select Keyboard
+- [ ] Step x - Select type of installation
+   - [ ] Ubuntu Server
+   - [ ] Ubuntu Server (minimized)
+   - [ ] Ubuntu Server
+   - [ ] Additional Options (Search for third-party drivers)
+- [ ] Network configuration
+
+Day 2 
+ToDo
+- [ ] ? 
