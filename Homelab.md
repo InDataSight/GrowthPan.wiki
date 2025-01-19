@@ -1,12 +1,12 @@
 Day 1 - Sun 19 Jan, 2025
 Goal: fresh install of the 22.04 LTS Ubuntu Server on BizoLab1, document installation process, logs, available commands after install.
 
-BizoLab1 - old hardware
+BizoLab1 - old hardware <br>
 [Intel i7-2600K(3.4GHz) 4/8](https://www.intel.com/content/www/us/en/products/sku/52214/intel-core-i72600k-processor-8m-cache-up-to-3-80-ghz/specifications.html)
-DDR3 4x4GB 16GB
-Samsung 860 EVO 250 GB
-Samsung 860 EVO 250 GB
-Samsung 980 1TB
+DDR3 4x4GB 16GB <br>
+Samsung 860 EVO 250 GB <br>
+Samsung 860 EVO 250 GB <br>
+Samsung 980 1TB <br>
 
 - [ ] Step x - setup boot in bios, place boot media
 
