@@ -5,7 +5,7 @@ Goal: fresh install of the 22.04 LTS Ubuntu Server on BizoLab1, document install
 
 BizoLab1 - old hardware <br>
 [Intel i7-2600K(3.4GHz) 4/8](https://www.intel.com/content/www/us/en/products/sku/52214/intel-core-i72600k-processor-8m-cache-up-to-3-80-ghz/specifications.html) <br>
-DDR3 4x4GB 16GB <br>
+DDR3 4x4GB (16GB) <br>
 Samsung 860 EVO 250 GB <br>
 Samsung 860 EVO 250 GB <br>
 Samsung 980 1TB <br>
