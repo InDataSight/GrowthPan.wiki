@@ -10,7 +10,10 @@ Samsung 860 EVO 250 GB <br>
 Samsung 860 EVO 250 GB <br>
 Samsung 980 1TB <br>
 
+General guide - [screen-by-screen guide](https://canonical-subiquity.readthedocs-hosted.com/en/latest/tutorial/screen-by-screen.html).
+
 - [ ] Step x - setup boot in bios, place boot media
+   - [ ] Guid for creating the usb boot drive
 
 - [ ] Step x - boot, select ''
 
@@ -21,6 +24,13 @@ Samsung 980 1TB <br>
 * Documentation: https://help.ubuntu.com/
 * Management: https://landscape.canonical.com/(https://landscape.canonical.com/)
 * Support: https://ubuntu.com/advantage(https://ubuntu.com/advantage) -> will open https://ubuntu.com/pro(https://ubuntu.com/pro)
+
+- [ ] what are the commands available at the moment?
+   - [ ] compgen -c | sort | less
+   - [ ] ls /bin /usr/bin | sort | less
+   - [ ] help
+   - [ ] man -k
+
 
 - [ ] Step x - Installer update e.g. from 23.08.01 to 24.10.1 <br>
 [Release notes](https://github.com/canonical/subiquity/releases)
