@@ -18,7 +18,7 @@ Samsung 980 1TB <br>
 ![Select Language](https://github.com/InDataSight/GrowthPan/blob/main/Linux_Ubuntu_Server_2204_basic_installation_1.png)
 ![Terminal](https://github.com/InDataSight/GrowthPan/blob/main/Linux_Ubuntu_Server_2204_terminal.jpg)
 
-* Documentation: https://help.ubuntu.com/(https://help.ubuntu.com/)
+* Documentation: https://help.ubuntu.com/
 * Management: https://landscape.canonical.com/(https://landscape.canonical.com/)
 * Support: https://ubuntu.com/advantage(https://ubuntu.com/advantage) -> will open https://ubuntu.com/pro(https://ubuntu.com/pro)
 
