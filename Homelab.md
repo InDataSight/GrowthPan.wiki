@@ -30,6 +30,14 @@ Samsung 980 1TB <br>
    - [ ] Additional Options (Search for third-party drivers)
 - [ ] Network configuration
 
-Day 2 
+Day 2 - Sun 20 Jan, 2025
 ToDo
-- [ ] ? 
+- [x] continue to work
+- [x] use PIP on LCD
+- [ ] test SW raid 0, SW raid 1
+
+Day 3 - Sun 21 Jan, 2025
+
+Day 4 - Sun 22 Jan, 2025
+
+Day 5 - Sun 23 Jan, 2025
