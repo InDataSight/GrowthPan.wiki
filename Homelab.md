@@ -52,7 +52,7 @@ ToDo
 - [x] use PIP on LCD
 - [ ] test SW raid 0, SW raid 1
 
-Day 3 - Sun 21 Jan, 2025
+Day 3 - Tue 21 Jan, 2025
 Always remember, clean drives, setup boot for both, setup root partition ext4 unmounted. <br>
 Then setup SW raid, and select md0 as drive.
 Good guide for my memory lost : https://www.youtube.com/watch?v=rJzHpc1kQW4&t=205s
@@ -77,6 +77,8 @@ Linux abc123 6.8.0-1018-azure #21-Ubuntu SMP Fri Nov  8 00:24:36 UTC 2024 x86_64
  Timing cached reads:   21006 MB in  1.99 seconds = 10540.56 MB/sec
  Timing buffered disk reads: 160 MB in  3.00 seconds =  53.29 MB/sec
 
-Day 4 - Sun 22 Jan, 2025
+Day 4 - Wen 22 Jan, 2025
+- [ ] fix dates
+- [ ] fix and improve the <br> , new lines for text
 
 Day 5 - Sun 23 Jan, 2025
