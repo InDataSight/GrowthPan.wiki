@@ -53,6 +53,9 @@ ToDo
 - [ ] test SW raid 0, SW raid 1
 
 Day 3 - Sun 21 Jan, 2025
+Always remember, clean drives, setup boot for both, setup root partition ext4 unmounted. <br>
+Then setup SW raid, and select md0 as drive.
+Good guide for my memory lost : https://www.youtube.com/watch?v=rJzHpc1kQW4&t=205s
 
 Day 4 - Sun 22 Jan, 2025
 
