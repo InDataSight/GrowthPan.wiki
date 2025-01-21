@@ -9,6 +9,8 @@ DDR3 4x4GB (16GB) <br>
 Samsung 860 EVO 250 GB <br>
 Samsung 860 EVO 250 GB <br>
 Samsung 980 1TB <br>
+2xLOB 1 Gbps, 2xPCIe 1 Gnps <br>
+- [ ] ToDo: Define network strategy (validate ? bond 2x1 Gbps, direct connect to workstation bond 2x1 Gbps)
 
 General guide - [screen-by-screen guide](https://canonical-subiquity.readthedocs-hosted.com/en/latest/tutorial/screen-by-screen.html).
 
