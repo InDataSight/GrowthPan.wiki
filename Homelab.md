@@ -56,6 +56,13 @@ Day 3 - Sun 21 Jan, 2025
 Always remember, clean drives, setup boot for both, setup root partition ext4 unmounted. <br>
 Then setup SW raid, and select md0 as drive.
 Good guide for my memory lost : https://www.youtube.com/watch?v=rJzHpc1kQW4&t=205s
+Todo
+- [x] SW raid 1 installed
+
+hdparm -tT /dev/sda
+hdparm -tT /dev/sdb
+hdparm -tT /dev/md0
+hdparm -tT /dev/nvmen01?
 
 Day 4 - Sun 22 Jan, 2025
 
