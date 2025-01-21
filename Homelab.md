@@ -59,10 +59,23 @@ Good guide for my memory lost : https://www.youtube.com/watch?v=rJzHpc1kQW4&t=20
 Todo
 - [x] SW raid 1 installed
 
-hdparm -tT /dev/sda
-hdparm -tT /dev/sdb
-hdparm -tT /dev/md0
-hdparm -tT /dev/nvmen01?
+hdparm -tT /dev/sda read write ~530-540 MB/sec
+hdparm -tT /dev/sdb read write ~530-540 MB/sec
+hdparm -tT /dev/md0 read write ~x MB/sec
+hdparm -tT /dev/nvmen01? read write ~x MB/sec
+
+How fast is the drives on Azure VM ?<br>
+
+~$ uname -a
+Linux abc123 6.8.0-1018-azure #21-Ubuntu SMP Fri Nov  8 00:24:36 UTC 2024 x86_64 x86_64 x86_64 GNU/Linux
+
+~$ sudo hdparm -tT /dev/sda
+ Timing cached reads:   21746 MB in  1.99 seconds = 10913.07 MB/sec
+ Timing buffered disk reads: 178 MB in  3.02 seconds =  58.94 MB/sec
+
+~$ sudo hdparm -tT /dev/sdb
+ Timing cached reads:   21006 MB in  1.99 seconds = 10540.56 MB/sec
+ Timing buffered disk reads: 160 MB in  3.00 seconds =  53.29 MB/sec
 
 Day 4 - Sun 22 Jan, 2025
 
