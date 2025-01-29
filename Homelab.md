@@ -1,5 +1,7 @@
 [22.04 LTS Jammy Jellyfish) EOL April 2027 ](https://ubuntu.com/about/release-cycle)
 
+---
+
 Day 1 - Sun 19 Jan, 2025
 Goal: fresh install of the 22.04 LTS Ubuntu Server on BizoLab1, document installation process, logs, available commands after install.
 
@@ -9,8 +11,7 @@ DDR3 4x4GB (16GB) <br>
 Samsung 860 EVO 250 GB <br>
 Samsung 860 EVO 250 GB <br>
 Samsung 980 1TB <br>
-2xLOB 1 Gbps, 2xPCIe 1 Gnps <br>
-- [ ] ToDo: Define network strategy (validate ? bond 2x1 Gbps, direct connect to workstation bond 2x1 Gbps)
+2xLOB 1 Gbps, 2xPCIe 1 Gbps <br>
 
 General guide - [screen-by-screen guide](https://canonical-subiquity.readthedocs-hosted.com/en/latest/tutorial/screen-by-screen.html).
 
@@ -33,7 +34,6 @@ General guide - [screen-by-screen guide](https://canonical-subiquity.readthedocs
    - [ ] help
    - [ ] man -k
 
-
 - [ ] Step x - Installer update e.g. from 23.08.01 to 24.10.1 <br>
 [Release notes](https://github.com/canonical/subiquity/releases)
 
@@ -46,11 +46,16 @@ General guide - [screen-by-screen guide](https://canonical-subiquity.readthedocs
    - [ ] Additional Options (Search for third-party drivers)
 - [ ] Network configuration
 
+---
+
 Day 2 - Sun 20 Jan, 2025
 ToDo
 - [x] continue to work
 - [x] use PIP on LCD
-- [ ] test SW raid 0, SW raid 1
+- [x] test SW raid 0
+- [ ] test SW raid 1
+
+---
 
 Day 3 - Tue 21 Jan, 2025
 Always remember, clean drives, setup boot for both, setup root partition ext4 unmounted. <br>
@@ -77,9 +82,13 @@ Linux abc123 6.8.0-1018-azure #21-Ubuntu SMP Fri Nov  8 00:24:36 UTC 2024 x86_64
  Timing cached reads:   21006 MB in  1.99 seconds = 10540.56 MB/sec
  Timing buffered disk reads: 160 MB in  3.00 seconds =  53.29 MB/sec
 
+---
+
 Day 4 - Wen 22 Jan, 2025
 - [x] fix dates
 - [ ] fix and improve the <br> , new lines for text
+
+---
 
 Day 5 - 23 Jan, 2025<br>
 <br>
@@ -93,12 +102,17 @@ Day 9 - 27 Jan, 2025<br>
 <br>
 Day 10 - 28 Jan, 2025<br>
 <br>
+
+---
+
 Day 11 - 29 Jan, 2025<br>
 Add user to sudo group
 [usermod](https://man7.org/linux/man-pages/man8/usermod.8.html) -aG sudo username<br>
 [groups](https://man7.org/linux/man-pages/man1/groups.1.html) username<br>
 [sudo](https://man7.org/linux/man-pages/man8/sudo.8.html) [visudo](https://man7.org/linux/man-pages/man8/visudo.8.html)<br>
 add: user   ALL=(ALL:ALL) ALL<br>
+
+---
 
 Day 12 - 30 Jan, 2025<br>
 <br>
