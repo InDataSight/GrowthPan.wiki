@@ -82,23 +82,23 @@ Day 4 - Wen 22 Jan, 2025
 - [ ] fix and improve the <br> , new lines for text
 
 Day 5 - 23 Jan, 2025<br>
-<br> no action
+<br>
 Day 6 - 24 Jan, 2025<br>
-<br> no action
+<br>
 Day 7 - 25 Jan, 2025<br>
-<br> no action
+<br>
 Day 8 - 26 Jan, 2025<br>
-<br> no action
+<br>
 Day 9 - 27 Jan, 2025<br>
-<br> no action
+<br>
 Day 10 - 28 Jan, 2025<br>
-<br> no action
+<br>
 Day 11 - 29 Jan, 2025<br>
 Add user to sudo group
-usermod(https://man7.org/linux/man-pages/man8/usermod.8.html) -aG sudo username<br>
-groups(https://man7.org/linux/man-pages/man1/groups.1.html) username<br>
-sudo(https://man7.org/linux/man-pages/man8/sudo.8.html) visudo(https://man7.org/linux/man-pages/man8/visudo.8.html)<br>
+[usermod](https://man7.org/linux/man-pages/man8/usermod.8.html) -aG sudo username<br>
+[groups](https://man7.org/linux/man-pages/man1/groups.1.html) username<br>
+[sudo](https://man7.org/linux/man-pages/man8/sudo.8.html) [visudo](https://man7.org/linux/man-pages/man8/visudo.8.html)<br>
 add: user   ALL=(ALL:ALL) ALL<br>
 
 Day 12 - 30 Jan, 2025<br>
-<br> no action
+<br>
