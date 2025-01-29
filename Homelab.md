@@ -106,11 +106,16 @@ Day 10 - 28 Jan, 2025<br>
 ---
 
 Day 11 - 29 Jan, 2025<br>
-Add user to sudo group
+Add user to sudo group<br>
+
 [usermod](https://man7.org/linux/man-pages/man8/usermod.8.html) -aG sudo username<br>
 [groups](https://man7.org/linux/man-pages/man1/groups.1.html) username<br>
+^^^ not sure if this works in the Debian
+<br>
 [sudo](https://man7.org/linux/man-pages/man8/sudo.8.html) [visudo](https://man7.org/linux/man-pages/man8/visudo.8.html)<br>
 add: user   ALL=(ALL:ALL) ALL<br>
+* how to add user to sudo with no pasw for some commands only
+* how to add user to sude wit hno posw for all
 
 ---
 
