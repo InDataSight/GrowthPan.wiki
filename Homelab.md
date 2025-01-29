@@ -78,7 +78,27 @@ Linux abc123 6.8.0-1018-azure #21-Ubuntu SMP Fri Nov  8 00:24:36 UTC 2024 x86_64
  Timing buffered disk reads: 160 MB in  3.00 seconds =  53.29 MB/sec
 
 Day 4 - Wen 22 Jan, 2025
-- [ ] fix dates
+- [x] fix dates
 - [ ] fix and improve the <br> , new lines for text
 
-Day 5 - Sun 23 Jan, 2025
+Day 5 - 23 Jan, 2025<br>
+<br> no action
+Day 6 - 24 Jan, 2025<br>
+<br> no action
+Day 7 - 25 Jan, 2025<br>
+<br> no action
+Day 8 - 26 Jan, 2025<br>
+<br> no action
+Day 9 - 27 Jan, 2025<br>
+<br> no action
+Day 10 - 28 Jan, 2025<br>
+<br> no action
+Day 11 - 29 Jan, 2025<br>
+Add user to sudo group
+usermod(https://man7.org/linux/man-pages/man8/usermod.8.html) -aG sudo username<br>
+groups(https://man7.org/linux/man-pages/man1/groups.1.html) username<br>
+sudo(https://man7.org/linux/man-pages/man8/sudo.8.html) visudo(https://man7.org/linux/man-pages/man8/visudo.8.html)<br>
+add: user   ALL=(ALL:ALL) ALL<br>
+
+Day 12 - 30 Jan, 2025<br>
+<br> no action
