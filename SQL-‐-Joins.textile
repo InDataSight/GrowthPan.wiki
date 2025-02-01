@@ -1,5 +1,4 @@
 Table PhoneCalls
-
 call_id rec_id
 1 3
 2 1
@@ -12,7 +11,83 @@ call_id region
 3 LA
 4 AP
 
+INNER
+---
 SELECT pc.call_id, pc.rec_id, pi.region
 FROM PhoneCalls pc
 INNER JOIN PhoneInfo pi
   ON pc.call_id = pi.call_id;
+
+call_id | rec_id | region
+--------+--------+-------
+1       | 3      | US
+2       | 1      | EU
+3       | 1      | LA
+
+LEFT
+---
+SELECT pc.call_id, pc.rec_id, pi.region
+FROM PhoneCalls pc
+LEFT JOIN PhoneInfo pi
+  ON pc.call_id = pi.call_id;
+
+call_id | rec_id | region
+--------+--------+-------
+1       | 3      | US
+2       | 1      | EU
+3       | 1      | LA
+
+RIGHT
+---
+SELECT pc.call_id, pc.rec_id, pi.region
+FROM PhoneCalls pc
+RIGHT JOIN PhoneInfo pi
+  ON pc.call_id = pi.call_id;
+
+call_id | rec_id | region
+--------+--------+-------
+1       | 3      | US
+2       | 1      | EU
+3       | 1      | LA
+NULL    | NULL   | AP
+
+FULL OUTER JOIN
+---
+SELECT COALESCE(pc.call_id, pi.call_id) AS call_id,
+       pc.rec_id,
+       pi.region
+FROM PhoneCalls pc
+FULL OUTER JOIN PhoneInfo pi
+  ON pc.call_id = pi.call_id;
+
+call_id | rec_id | region
+--------+--------+-------
+1       | 3      | US
+2       | 1      | EU
+3       | 1      | LA
+4       | NULL   | AP
+
+CROSS
+---
+
+SELECT pc.call_id AS phonecalls_call_id,
+       pc.rec_id,
+       pi.call_id AS phoneinfo_call_id,
+       pi.region
+FROM PhoneCalls pc
+CROSS JOIN PhoneInfo pi;
+
+phonecalls_call_id | rec_id | phoneinfo_call_id | region
+-------------------+--------+-------------------+-------
+1                  | 3      | 1                 | US
+1                  | 3      | 2                 | EU
+1                  | 3      | 3                 | LA
+1                  | 3      | 4                 | AP
+2                  | 1      | 1                 | US
+2                  | 1      | 2                 | EU
+2                  | 1      | 3                 | LA
+2                  | 1      | 4                 | AP
+3                  | 1      | 1                 | US
+3                  | 1      | 2                 | EU
+3                  | 1      | 3                 | LA
+3                  | 1      | 4                 | AP
